@@ -1,7 +1,8 @@
 Welcome to the Sharp-Scrabble-Resolver wiki!
 
 Different projects in this repository
-you can test with Dawg.Resolver.Winform, which uses Dawg structure to resolve scrrable words
+you can test with Dawg.Resolver.Winform, which uses Dawg structure to resolve french scrabble words
+![Dawg.resolver.winform](https://user-images.githubusercontent.com/3501675/72907615-6af11680-3d34-11ea-961c-21efa1412580.png)
 You can download a release version in releases tab
 
 - some projects are not finished
